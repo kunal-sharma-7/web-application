@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    min-height: 100vh;
+}
+.left {
+    width: 45%;
+    padding: 65px 6%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: white;
+}
+.logo {
+    font-size: 29px;
+    font-weight: bold;
+    color: blue;
+    margin-bottom: 85px;
+    letter-spacing: 1px;
+}
+h1 {
+    color: blue;
+    font-size: 34px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.text {
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+.label {
+    color: rgb(161, 55, 161);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+#loginForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.input_group {
+    width: 100%;
+    border: 1px solid antiquewhite;
+    padding: 13px 22px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.input_group label {
+    font-size: 15px;
+    color: gray;
+}
+.input_group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: blue;
+}
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 20px 0 55px;
+    font-size: 15px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.remember {
+    color: gray;
+}
+.remember input {
+    accent-color: blue;
+}
+.options a {
+    text-decoration: none;
+    color:gray;
+}
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 65px;
+}
+
+button {
+    padding: 15px 42px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-btn {
+    background-color: blue;
+    color: white;
+    border: 1px solid blue;
+    box-shadow: 0 3px 5px lightgray;
+}
+
+.signup-btn {
+    background-color: white;
+    color: blue;
+    border: 1px solid blue;
+}
+
+
+
+.right {
+    width: 54%;
+    min-height: 100vh;
+    background-color:whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    margin-top: 75px;
+}
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    color: #606060;
+    font-size: 21px;
+    padding-bottom: 9px;
+}
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: blue;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.pic img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.social {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 15px;
+}
+
+.social a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
