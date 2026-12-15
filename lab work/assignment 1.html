@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>abc</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <header class="main-head">
+    <h1>KUNAL SHARMA</h1>
+    <p>computer engineering student  </p>
+    <nav class="nav">
+      <a  href="#about" class="nav a">about </a>| 
+      <a href="#education" class="nav b">education</a>|
+      <a href="#interest" class="nav c">interest</a>|
+      <a href="#contact" class="nav d">contact</a>
+    </nav>
+    </header>
+    <main>
+      
+      <section id="about">
+        <h2>About Me</h2>
+        <img src="ppf.png" alt="man" width="200" height="200" />
+        <p>
+          I am a computer engineering student studying in advance engineering
+          college.I like to play chess and pingpong.
+        </p>
+        <p>
+          Visit
+          <a href="https://mozilla.org" target="_blank" rel="noopener noreferrer">,MDN Web Docs</a>
+ my favourite place to learn HTML.
+        </p>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Institution</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bachelor (running)</td>
+              <td>Advanced Engineering College</td>
+              <td>2023 - present</td>
+            </tr>
+            <tr>
+              <td>+2 Science</td>
+              <td>Prasadi Higher Secondary School</td>
+              <td>2021 - 2023</td>
+            </tr>
+            <tr>
+              <td>SEE</td>
+              <td>nightingale Secondary School</td>
+              <td>2021</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="interests">
+         <h2>Interests and Goals</h2>
+      
+      <div class="interests-container">
+       
+      <div class="interests-hobby">
+      <h3>My hobbies</h3>
+      <ul>
+        <li>Playing videogames</li>
+        <li>Reading novels</li>
+        <li>Reading news </li>
+        <li>listening to musics</li>
+      </ul>
+</div>
+<div class="interests-goal">
+      <h3>My goals this semester</h3>
+      <ol>
+        <li>Build my own portfolio website</li>
+        <li>Learn JavaScript properly</li>
+        <li>Finish the web project on time</li>
+      </ol>
+      </div>
+      </div>
+    </section>
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="?" method="post">
+          <p>
+            <label for="cname">full name:</label>
+          </p>
+          <p>
+            <input type="text" id="cname" name="name" required />
+          </p>
+          <p>
+            <label for="email">email:</label>
+            </p>
+            <p>
+            <input type="text" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="phone">Phone (10 digits):</label>
+          </p>
+          <p>
+            <input type="tel" id="phone" name="phone" maxlength="10" required />
+          </p>
+          <fieldset>
+            <!-- fieldset is used to group related labels  -->
+            <legend>Gender</legend>
+            <!-- legend is used to give caption int he fieldset -->
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Other</label>
+          </fieldset>
+          <p>
+            <label for="program">Program:</label>
+            <select id="program" name="program" required>
+              <option value="">Select</option>
+              <option value="computer">Computer Engineering</option>
+              <option value="civil">Civil Engineering</option>
+              <option value="electronics">Electronics Engineering</option>
+            </select>
+          </p>
+          <fieldset>
+            <legend>Interests</legend>
+            <input
+              type="checkbox"
+              id="webdev"
+              name="interests"
+              value="webdev"
+            />
+            <label for="webdev">Web development</label>
+
+            <input type="checkbox" id="ai" name="interests" value="ai" />
+            <label for="ai">AI</label>
+
+            <input
+              type="checkbox"
+              id="networks"
+              name="interests"
+              value="networks"
+            />
+            <label for="networks">Networks</label>
+          </fieldset>
+   <p>
+          <label for="message">message</label>
+          <textarea id="message" name="message" rows="7"></textarea>
+          </p>
+          <button type="submit">send</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; Kunal Sharma| <a href="#top">Back to top</a></p>
+    </footer>
+  </body>
+</html>

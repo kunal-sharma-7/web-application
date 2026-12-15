@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+#top {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 1.5;
+  background-color: rgb(220, 240, 247);
+}
+.main-head {
+  background-color: darkblue;
+  text-align: center;
+  color: white;
+  padding: 10px 4px;
+}
+h2
+{
+  color:blue
+}
+thead th{
+  background-color: blue;
+  color: white;
+  text-align:left;
+}
+.nav {
+  text-decoration: none;
+  justify-content: center;
+  padding: 12px 12px;
+  color: white;
+}
+#about{
+  background-color: white;
+  padding: 10px 10px;
+}
+#education
+{
+  background-color: white;
+}
+.a {
+  padding: 20px 20px;
+}
+.b {
+  padding: 20px 20px;
+}
+.c {
+  padding: 20px 20px;
+}
+.d {
+  padding: 20px 20px;
+}
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px 10px;
+}
+#interests
+{
+  background-color: white;
+}
+.interests-container
+{
+   background-color: white;
+  display: flex;
+  flex-wrap:wrap;
+  justify-content: space-around;
+}
+h3{
+  color: blue;
+}
+#contact
+{
+  background-color: white;
+  flex-wrap:wrap;
+}
+button{
+  background-color: blue;
+  color: white;
+}
