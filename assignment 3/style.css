@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial;
+  color: rgb(40, 40, 138);
+  background-color: whitesmoke;
+  line-height: 1.5;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+/* 
+to make it so it fit in mobile */
+.sheader {
+  background-color: rgb(40, 40, 138);
+  color: white;
+  padding: 1.25rem 1rem;
+  text-align: center;
+}
+.sheader h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+}
+.snav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.snav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px; 
+}
+.snav a:hover {
+    text-decoration: underline;
+    text-decoration-color: greenyellow;
+}
+/* Main layout */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+/* for mobile grid */
+.ggrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+.card {
+  background-color: white;
+  border: 1px solid whitesmoke;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.cardbody {
+  padding: 1rem;
+}
+.cardbody h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+}
+.cardbody p {
+  margin: 0;
+  color: grey;
+  font-size: 0.95rem;
+}
+.sfooter {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  color: grey;
+  border-top: 1px solid #d1d5db;
+  background-color: rgb(184, 184, 255);
+}
+/* for desktop */
+@media (min-width: 768px) {
+  .snav {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+  }
+  .ggrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
